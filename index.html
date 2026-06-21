@@ -1,0 +1,114 @@
+<htm>
+  <head>
+    <title>My portfolio</title>
+    <style>
+      body{
+      background-image:url("Pin.jpeg");
+      background-attachment:fixed;
+      background-size:cover;
+      background-repeat:no-repeat;
+      background-position:center;
+      margin:0;
+      padding:20px;
+      transform:none;
+      }
+    
+    
+      h1{
+        color:green;
+        font-weight:bold;
+      }
+      h2{
+        color:white;
+      }
+      button{
+        background-color:darkgreen;
+        color:white;
+        background-position:center;
+        border-radius:50px;
+        width:100px;
+        length:40px;
+        border-color: green;
+      }
+      nav{
+        color:white;
+      }
+      slider{
+    position:relative;
+    width:50%;
+    max-width:90px;
+    height:40px;
+    margin:auto;
+    overflow:hidden;
+}
+
+.slide{
+    position:absolute;
+    width:50%;
+    height:40%;
+    object-fit:cover;
+    border-radius:15px;
+    animation:carousel 15s infinite;
+}
+
+.slide:nth-child(1){animation-delay:0s;}
+.slide:nth-child(2){animation-delay:3s;}
+.slide:nth-child(3){animation-delay:6s;}
+.slide:nth-child(4){animation-delay:9s;}
+.slide:nth-child(5){animation-delay:12s;}
+
+@keyframes carousel{
+    0%{
+        left:15%;
+        transform:scale(1);
+        opacity:1;
+        z-index:3;
+    }
+    25%{
+        left:55%;
+        transform:scale(0.8);
+        opacity:0.6;
+    }
+    50%{
+        left:85%;
+        transform:scale(0.6);
+    }
+    75%{
+        left:-25%;
+        transform:scale(0.6);
+    }
+    100%{
+        left:15%;
+        transform:scale(1);
+        opacity:1;
+        z-index:3;
+    }
+      }
+      
+    </style>
+  </head>
+  <body>
+     <nav style="display:flex; align-items:center; gap:15px;">
+  <img src="Web.png" alt="Logo" width="100">
+       <a href="index.html">Home</a>
+       <a href="about us.html">About us</a>
+       <a href="Contact.html">Contact</a> 
+  </nav>
+  <h1>Building the web, one line of code at a time.</h1>
+  <h2>I am Omama, a student<br> web developer specializing in front-end technologies like HTML5, CSS3, and JavaScript.<br> I focus on creating fast, user-friendly portfolio websites.<br> Let's collaborate on your next project!</h2>
+  <a href="projects.html">
+  <button>
+    view projects
+  </button>
+  </a>
+
+<div class="slider">
+    <img src="img1.jpeg" class="slide">
+    <img src="img2.jpeg" class="slide">
+    <img src="img3.jpeg" class="slide">
+    <img src="img4.jpeg" class="slide">
+    <img src="img5.jpeg" class="slide">
+</div>
+
+</body>
+</html>
